@@ -19,19 +19,19 @@
 
 ### Executive Profile
 
-Adaptive Software Engineer, Systems Architect, and CTO with broad technical leadership experience across high-concurrency cloud services, low-level Linux networking runtimes, event-driven streaming pipelines, serverless edge automation, and machine-first Knowledge Graph governance. 
+Systems Architect, Software Engineer, and CTO delivering high-concurrency Go backends, enterprise Linux network infrastructure, modern web runtimes (React 19, TypeScript), and cross-platform native client engines (Flutter, Wails v3).
 
-Proven track record bridging high-throughput backend runtimes (**Go**, **Rust**, **NestJS**, **Kafka**) with containerized orchestration (**Docker**, **Kubernetes**, **ArgoCD**), enterprise bare-metal virtualization (**Proxmox VE HA**), native desktop frameworks (**Wails v3**, **Svelte 5**), cross-platform client systems (**Flutter**, **Dart**), and upstream open-source engine contributions.
+Proven track record bridging high-throughput backend runtimes (**Go**, **NestJS**, **Kafka**, **gRPC**) with containerized orchestration (**Docker**, **Kubernetes**, **ArgoCD**), bare-metal virtualization (**Proxmox VE**), low-level Linux networking (`tc`, policy routing, nftables), and upstream open-source contributions.
 
 ---
 
 ### Production Impact & Architectural Highlights
 
-| Strategic Domain | Architecture & Technical Stack | Measured Production Impact |
+| Strategic Domain | Architecture & Technical Stack | Concrete Production Impact |
 | :--- | :--- | :--- |
-| **High-Concurrency Backend Migration** | Golang (Gin, GORM, Fiber v3, FastHTTP, gRPC) | Led core architectural migration from legacy NestJS/Prisma services into Go; enforced `pprof` allocation profiling benchmarks to cut p99 latency by **~40%** and reduce memory overhead by **~35%**. |
-| **Autonomous AI Engineering Tooling** | In-house GitLab CI/CD reviewer agent (Cline + self-hosted LLM runtime) | Designed and deployed an autonomous in-house AI code reviewer agent for automated diff inspection and security linting, slashing manual code-review bottlenecks by **~50%**. |
-| **Supply-Chain Defense & GitOps** | Harbor, Sonatype Nexus, ArgoCD, Kubernetes, Proxmox VE | Deployed private container registries and caching mirrors (Alpine APK, PyPI, Pub) ensuring 100% deterministic build reproducibility; maintained **99.9% uptime** across HA virtualization clusters. |
+| **High-Concurrency Backend Migration** | Golang (Gin, GORM, Fiber v3, FastHTTP, gRPC) | Led core architectural migration from legacy NestJS/Prisma services to Go; enforced `pprof` allocation profiling benchmarks to eliminate GC pressure and tail-latency spikes. |
+| **CI/CD Review & Automation Tooling** | GitLab CI/CD pipelines, multi-LLM fallback chains, OMP harness | Deployed automated CI/CD code inspection pipelines and multi-model translation/review services for continuous diff validation and security linting. |
+| **Supply-Chain Defense & GitOps** | Harbor, Sonatype Nexus, ArgoCD, Kubernetes, Proxmox VE | Deployed private container registries and caching mirrors (Alpine APK, PyPI, Pub) ensuring deterministic build reproducibility during network outages; operated HA virtualization clusters. |
 | **Real-Time Control Planes & Media** | Pion WebRTC SFU, low-latency WebSockets, Apache Kafka | Architected native WebRTC SFU media pipelines and asynchronous microservice streaming with sub-millisecond route dispatch and automated PII-masked telemetry. |
 | **Linux Networking & VPN Infrastructure** | Policy Routing (`ip rule`/`ip route`), nftables, WireGuard, OpenVPN, Xray, PowerDNS | Engineered multi-protocol VPN gateways with automated routing failovers, packet-level diagnostics (`tcpdump`), and authoritative split-horizon recursive DNS. |
 
@@ -42,7 +42,7 @@ Proven track record bridging high-throughput backend runtimes (**Go**, **Rust**,
 #### Languages
 [![Go](https://img.shields.io/badge/Go_1.26-00ADD8?style=flat-square&logo=go&logoColor=white)](https://go.dev)
 [![Rust](https://img.shields.io/badge/Rust-DEA584?style=flat-square&logo=rust&logoColor=black)](https://www.rust-lang.org)
-[![Dart](https://img.shields.io/badge/Dart_(Expert)-0175C2?style=flat-square&logo=dart&logoColor=white)](https://dart.dev)
+[![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)](https://dart.dev)
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org)
 [![JavaScript](https://img.shields.io/badge/JavaScript_(ES6+)-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 [![C](https://img.shields.io/badge/C_(FFI)-A8B9CC?style=flat-square&logo=c&logoColor=black)](https://en.cppreference.com/w/c)
@@ -83,24 +83,56 @@ Proven track record bridging high-throughput backend runtimes (**Go**, **Rust**,
 [![PowerDNS](https://img.shields.io/badge/PowerDNS-006699?style=flat-square&logo=powerdns&logoColor=white)](https://www.powerdns.com)
 [![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)](https://nginx.org)
 
-#### Desktop, Edge & Client Systems
-[![Wails v3](https://img.shields.io/badge/Wails_v3-DF0000?style=flat-square&logo=wails&logoColor=white)](https://wails.io)
+#### Frontend & Web Runtimes
+[![React 19](https://img.shields.io/badge/React_19-61DAFB?style=flat-square&logo=react&logoColor=black)](https://react.dev)
+[![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)](https://nextjs.org)
 [![Svelte 5](https://img.shields.io/badge/Svelte_5-FF3E00?style=flat-square&logo=svelte&logoColor=white)](https://svelte.dev)
 [![Tailwind CSS v4](https://img.shields.io/badge/Tailwind_CSS_v4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)](https://tailwindcss.com)
-[![Flutter](https://img.shields.io/badge/Flutter_(Expert)-02569B?style=flat-square&logo=flutter&logoColor=white)](https://flutter.dev)
-[![Riverpod](https://img.shields.io/badge/Riverpod-00E5FF?style=flat-square&logo=flutter&logoColor=black)](https://riverpod.dev)
-[![Cloudflare Workers & D1](https://img.shields.io/badge/Cloudflare_Workers_%26_D1-F38020?style=flat-square&logo=cloudflare&logoColor=white)](https://workers.cloudflare.com)
-[![Win32 C FFI](https://img.shields.io/badge/Win32_C_FFI-Manual_calloc_/_free-0078D6?style=flat-square&logo=windows&logoColor=white)](https://learn.microsoft.com/en-us/windows/win32/)
 
+#### Desktop, Edge & Native Systems
+[![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)](https://flutter.dev)
+[![Wails v3](https://img.shields.io/badge/Wails_v3-DF0000?style=flat-square&logo=wails&logoColor=white)](https://wails.io)
+[![Riverpod](https://img.shields.io/badge/Riverpod-00E5FF?style=flat-square&logo=flutter&logoColor=black)](https://riverpod.dev)
+[![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white)](https://workers.cloudflare.com)
+[![Win32 C FFI](https://img.shields.io/badge/Win32_C_FFI-calloc_/_free-0078D6?style=flat-square&logo=windows&logoColor=white)](https://learn.microsoft.com/en-us/windows/win32/)
 ---
 
 ### Featured Systems & Open-Source Projects
+
+#### [Personal Operating System (POS)](https://github.com/Vonarian/pos)
+**Local-First Telemetry, Delta Sync & 4-Quadrant Routine Daemon**  
+*Go 1.26 • PostgreSQL (`pgx`) • Flutter • Drift SQLite • Kotlin Health Connect • Home Assistant*
+- Engineered a local-first telemetry state machine pairing a **Go 1.26** REST/WebSocket delta-synchronization daemon with an offline-first **Flutter/Android** client backed by **Drift SQLite**.
+- Implemented native Android **Kotlin** bridges for **Health Connect** differential polling (`ChangesToken`), background sync via **WorkManager**, and bidirectional **Home Assistant** NFC tag event ingestion.
+
+#### [NetRater](https://github.com/Vonarian/netrater)
+**Autonomous Linux SD-WAN & AIMD Traffic-Shaping Appliance**  
+*Go • Linux Traffic Control (`tc`) • HTB / `fq_codel` • `iptables` • Xray*
+- Built an autonomous QoS and traffic-shaping daemon in **Go** on Debian hardware (HP T630), combining Linux **`tc` HTB** class hierarchies and **`fq_codel`** queuing with active **AIMD** bandwidth control to eliminate bufferbloat under ISP congestion.
+- Routed traffic transparently via **Xray** proxy chains with tuned MTU 1500 / MSS 1460 to maintain interactive gaming and voice performance.
 
 #### [Gittar](https://github.com/Vonarian/gittar)
 **Native macOS Menu Bar Control Panel for GitLab Organizations**  
 *Go 1.26 • Wails v3 • Svelte 5 • TypeScript • Tailwind CSS v4*
 - Designed and engineered a lightweight native desktop control center for GitLab engineering teams.
 - Streams GitLab REST and GraphQL APIs entirely in-memory with sub-10ms query evaluation, providing real-time pipeline compile-state matrices, job failure log inspections, and inbox feeds with zero local filesystem overhead.
+
+#### [Gramercy](https://github.com/Vonarian/gramercy)
+**War Thunder Localization Cockpit & Community Delta Vault**  
+*Flutter • Dart • Riverpod 3 • Drift SQLite • worker_manager Isolates*
+- Cross-platform desktop application (Windows, Linux, macOS) virtualizing **50,000+ strings at 120Hz** (<8.3ms frame budget) via background **`worker_manager`** isolate pools.
+- Synthesizes localization overrides immutably over a **Drift SQLite** delta vault with atomic `.orig` backups, versioned presets, and official `testLocalization:b=yes` compatibility with zero game memory injection.
+
+#### [WTbgA](https://github.com/Vonarian/WTbgA)
+**Real-Time Flight Telemetry Assistant & RGB Hardware Synchronization**  
+*Flutter Windows Desktop • Local Game API • OpenRGB SDK • MSIX*
+- Shipped an open-source Windows desktop assistant (**12 GitHub stars**) consuming War Thunder's local loopback telemetry API.
+- Surfaces real-time flight instruments (*IAS*, climb rate, altitude) and tactical radar proximity alerts while driving reactive keyboard/chassis illumination via reverse-engineered raw TCP **OpenRGB SDK** packets.
+
+#### [TypeSpark](https://github.com/Vonarian/TypeSpark)
+**In-Browser AI Writing Companion with Shadow DOM Overlays**  
+*Manifest V3 • Shadow DOM • Gemini API*
+- Developed a Chrome/Firefox extension with isolated Shadow DOM overlays, CRUD rewrite pills, and keyboard-first navigation (`Alt+Shift+G`) avoiding host DOM stylesheet pollution.
 
 #### [Flutter Framework & Tooling (Upstream Contributions)](https://github.com/flutter/flutter/pulls?q=is%3Apr+author%3AVonarian+is%3Amerged)
 **Core Engine Tooling, Framework Native Assets & Developer Scaffolding**  
@@ -114,36 +146,15 @@ Proven track record bridging high-throughput backend runtimes (**Go**, **Rust**,
 *Dart • CLI Architecture • CI/CD Caching*
 - Contributed to Puro CLI ([pingbird/puro#144](https://github.com/pingbird/puro/pull/144)), engineering the `prepare` command to pre-download SDK artifacts and toolchains across headless, containerized CI/CD environments.
 
-#### [WTNews](https://github.com/Vonarian/wtnews)
-**3-Tier Failover News Aggregation Pipeline**  
-*Dart Backend • Cloudflare Workers (JS) • Edge Automation*
-- Engineered a zero-downtime news aggregation pipeline with automated 3-tier fallback logic: falls back seamlessly from the primary Dart backend to a serverless Cloudflare Edge Worker, defaulting to client-side scraping.
-
-#### [Window Watcher](https://github.com/Vonarian/window_watcher)
-**Low-Level Win32 API Bridge via Dart FFI**  
-*Dart • Foreign Function Interface (FFI) • Win32 C APIs*
-- Interfaced Dart directly with native C-based Win32 APIs for OS window manipulation and telemetry.
-- Manually manages heap memory lifecycle (`calloc`/`free`) to eliminate native memory leaks in unsafe execution contexts.
-
-#### OpenRGB Client
-**Binary Protocol Implementation over Raw TCP Sockets**  
-*Dart • Raw TCP Sockets • Binary Protocols*
-- Reverse-engineered the OpenRGB hardware synchronization protocol over raw TCP sockets.
-- Packed and unpacked low-level binary payloads (`ByteData`/`Uint8List`) in accordance with strict network protocol specifications.
-
-#### [Gramercy](https://github.com/Vonarian/gramercy)
-**War Thunder Localization Cockpit & Community Delta Vault**  
-*Flutter • Dart • Riverpod 3 • Drift SQLite • worker_manager Isolates*
-- Cross-platform desktop application (Windows, Linux, macOS) for non-destructive War Thunder localization management and community preset sharing.
-- Isolates user customizations into an external SQLite vault stored outside the game directory, protecting edits from being overwritten by major game patches.
-- Offloads 50,000+ string token filtering and CSV delta synthesis to background isolate pools (`worker_manager`), ensuring zero UI frame drops.
-- Integrates directly with Gaijin's official `testLocalization:b=yes` hook with zero game memory injection, maintaining 100% BattlEye Anti-Cheat (BEAC) compliance.
-
 #### [Aether](https://github.com/Vonarian/Aether)
 **Rust Userspace WARP Core for Censored Networks (Fork of [CluvexStudio/Aether](https://github.com/CluvexStudio/Aether))**  
 *Rust • MASQUE over HTTP/3 & HTTP/2 • Async Networking*
 - Contributed to userspace censorship-bypass tunneling core in Rust, authoring version flag diagnostics ([PR #23 — Merged](https://github.com/CluvexStudio/Aether/pull/23)), configurable tunnel health checks, reconnect threshold triggers, and CLI data-directory flags.
 
+#### [Window Watcher](https://github.com/Vonarian/window_watcher)
+**Low-Level Win32 API Bridge via Dart FFI**  
+*Dart • Foreign Function Interface (FFI) • Win32 C APIs*
+- Interfaced Dart directly with native C-based Win32 APIs for OS window manipulation and telemetry, manually managing heap memory lifecycle (`calloc`/`free`) to eliminate native leaks.
 ---
 
 ### Professional Trajectory
@@ -156,6 +167,14 @@ Proven track record bridging high-throughput backend runtimes (**Go**, **Rust**,
   Architecting open-source developer tooling and native macOS control centers.
 - **Full-Stack Software & DevOps Engineer** — **Self-Employed / Freelance** *(2021 – Aug 2025)*  
   Provisioning high-availability bare-metal Proxmox VE clusters, Linux policy routing firewalls, Kerio mail/VPN infrastructure, and production Flutter applications.
+
+---
+
+### Education
+
+- **M.Sc. in Pathogenic Microbiology** — **University of Science and Culture (USC)**, Tehran, Iran *(Enrolled)*
+- **B.Sc. in Microbiology** — **Islamic Azad University, Science and Research Branch (SRBIAU)**, Tehran, Iran *(Graduated)*
+- **Java Essentials Coursework** — **Tehran Institute of Technology (MFT)**, Tehran, Iran *(2016)*
 
 ---
 
