@@ -29,6 +29,7 @@ Go backends, React/Next.js web apps, Linux networking, CI/CD infrastructure, and
 ### Projects
 
 - **[netrater](https://github.com/Vonarian/netrater)** — Go traffic-shaping daemon on Debian using Linux `tc` (HTB + `fq_codel`), AIMD bandwidth control, `iptables`, and Xray to prevent bufferbloat.
+- **HP T630 Router & UDPSniper** — Bare-metal Debian 13 dual-band AP/router (`hostapd`, `dnsmasq`, `nftables`, multi-table `ip rule`, `fq` qdisc) running a custom Go `TPROXY` race engine (`ipset`, Redis, `SCHED_RR`), `3x-ui` routing watchdog, Cloudflare WARP, and Home Assistant.
 - **[pos](https://github.com/Vonarian/pos)** — Local-first personal telemetry & routine tracker: Go + PostgreSQL (`pgx`) sync daemon, Flutter + Drift SQLite client, Kotlin Health Connect / WorkManager bridges, and Home Assistant NFC events.
 - **[gittar](https://github.com/Vonarian/gittar)** — macOS menu bar client for GitLab (Go, Wails v3, Svelte 5) streaming REST/GraphQL pipelines, MR queues, and job logs in memory with an AI CI/CD Pipeline Doctor.
 - **[gramercy](https://github.com/Vonarian/gramercy)** — Desktop *War Thunder* localization editor (Flutter, Drift SQLite, background isolates) virtualizing 50k+ strings at 120Hz with atomic `.orig` backups.
